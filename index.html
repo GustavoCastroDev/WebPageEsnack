@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>E-Snack</title>
+</head>
+
+<body>
+    <!-- começo do cabeçalho do container principal -->
+    <header class="main-header">
+        <!--Criação do container-->
+        <div class="container-cabeca">
+            <!-- nav destinado a logo e as opções do menu-->
+            <nav>
+                <!-- div para a logo -->
+                <div class="logo">
+                    <a href="index.html"><img src="img/logo.png"></a>
+                </div>
+                <!-- lista não ordenada para as opções do menu -->
+                <ul class="opcoesmenu">
+                    <!-- lista para as opções do menu-->
+                    <li> <a class="menu-opcoes" href="#Home"> Home </a></li>
+                    <li> <a class="menu-opcoes" href="#Parceria"> Parcerias </a></li>
+                    <li> <a class="menu-opcoes" href="#Sobre"> Sobre </a></li>
+                    <li> <a class="menu-opcoes" href="#Contato"> Contato </a></li>
+                    </li>
+                </ul>
+                <div class="menu-icone">
+                    <img src="img/menu.png" alt="icone do menu">
+                </div>
+            </nav>
+            <!-- fim da nav-->
+        </div>
+    </header>
+    <!-- fim do cabeçalho do container principal -->
+
+    <!-- começo do conteúdo principal-->
+    <div class="background-container" id="Home">
+        <main>
+            <div class="container">
+                <div class="texto-principal">
+                    <h1>A sua cantina mais moderna</h1>
+                    <h2>Prático e Acessível</h2>
+                </div>
+                <!-- final do main text-->
+
+                <!-- main img-->
+                <div class="main-img">
+                    <img src="img/output-onlinegiftools.gif">
+                </div>
+            </div>
+            <!-- final do container-->
+        </main>
+        <!-- final do conteúdo principal-->
+    </div>
+    <!-- final do bacground-->
+
+    <!-- Texto sobre a parceria -->
+    <div class="texto-parceria" id="Parceria">
+        <h1 class="titulo-parceria"> Parceria</h1>
+        <h3 class="sobre-parceria">
+            A E-Snack proporciona a criação de um aplicativo exclusivo e personalizado para o seu comércio, facilitando
+            o gerenciamento das
+            mercadorias e a comunicação com os clientes. Nossa solução contribui com a modernização de diversos
+            estabelecimentos por meio das parcerias
+        </h3>
+    </div>
+    <!-- Fim do texto sobre a parceria -->
+
+    <section class="parcerias-app" >
+        <div class="container-app">
+            <!-- Começo da div de parcerias/app -->
+            <div class="app-img1">
+            </div>
+            <div class="app-img2">
+            </div>
+            <div class="app-download">
+                <button class="btn-download">
+                    <span class="shadow"></span>
+                    <span class="edge"></span>
+                    <span class="front text"> <a class="link-btn-download" href="https://forms.gle/FrsTXRKx7UWkU9nt9"
+                            target="_blank"> Clique aqui! </a> </span>
+                </button>
+            </div>
+        </div>
+        <!-- Fim da div de parcerias/app -->
+    </section>
+
+    <div id="Sobre" class="texto-sobre">
+        <h1 class="titulo-parceria"> Sobre Nós</h1>
+        <h3 class="sobre-parceria">
+            Somos uma empresa que visa modernizar, inovar e automatizar redes de cantinas. Acreditamos que cada rede
+            é única e merece uma abordagem personalizada, trazendo uma nova perspectiva prática e tecnológica. Nosso
+            foco está em realizar
+            uma automatização objetiva que gere resultados imediatos e satisfatórios para atender às demandas dos
+            nossos clientes.
+            Valorizamos a dedicação em cada projeto, o foco em soluções eficazes, e a cooperação entre nossa
+            equipe e nossos clientes para garantir o sucesso de cada implementação. Esses valores são fundamentais
+            para
+            entregar excelência em tudo o que fazemos.
+        </h3>
+    </div>
+
+    <div class="Sobre-nós">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-item">
+                    <img src="img/img-carrossel1.png" alt="" srcset="">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/img-carrossel2.png" alt="" srcset="">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/img-carrossel3.png" alt="" srcset="">
+                </div>
+            </div>
+            <button class="carousel-button prev" onclick="prevSlide(); pauseAutoSlide()">&#10094;</button>
+            <button class="carousel-button next" onclick="nextSlide(); pauseAutoSlide()">&#10095;</button>
+            <!-- Checkboxes para navegação -->
+            <div class="carousel-indicators">
+                <input type="radio" name="carousel-indicator" onclick="goToSlide(0); pauseAutoSlide()" checked>
+                <input type="radio" name="carousel-indicator" onclick="goToSlide(1); pauseAutoSlide()">
+                <input type="radio" name="carousel-indicator" onclick="goToSlide(2); pauseAutoSlide()">
+            </div>
+        </div>
+    </div>
+
+    <!-- section diferenciais-->
+    <section class="diferenciais">
+        <div class="container">
+            <!-- div do card1-->
+            <div class="card">
+                <img src="img/card1.png" alt="cartão1">
+                <h3 class="titulo">Objetivo</h3>
+                <p class="card-desc">
+                    O objetivo da E-snack é tornar as cantinas escolares e comerciais mais modernas com um
+                    aplicativo
+                    que torna a compra de lanches mais fácil, eliminando filas e aumentando a praticidade.
+                </p>
+            </div>
+
+            <!-- div do card2-->
+            <div class="card">
+                <img src="img/card2.png" alt="cartão2">
+                <h3 class="titulo">Visão</h3>
+                <p class="card-desc">
+                    A E-snack visa ser reconhecida pela inovação e excelência no setor de automação de comércios do
+                    ramo
+                    alimentício, sendo conhecida na digitalização de cantinas e estabelecimentos locais.
+
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="img/card3.png" alt="cartão3">
+                <h3 class="titulo">Valores</h3>
+                <p class="card-desc">
+                    A empresa valoriza aspectos como a inovação tecnológica, a qualidade na prestação de serviço, a
+                    sustentabilidade, a transparência, a responsabilidade social e o foco no cliente.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- final da section diferenciais -->
+
+    <!-- Início sobre nós -->
+
+    <!-- Fim sobre nós -->
+
+    <!-- iníco do footer -->
+    <footer>
+
+        <div class="container" id="Contato">
+            <!-- Ul 1 -->
+            <ul>
+                <img src="img/logo.png" alt="logo">
+                <p>Modernizando Cantinas, Simplificando o Dia a Dia: Tecnologia que Nutre, Serviço que Encanta!
+                </p>
+                <div class="redes-sociais">
+                    <a href="https://www.facebook.com/profile.php?id=61560088689606">
+                        <img src="img/facebook.png" alt="facebook"> </a>
+
+                    <a href="https://www.instagram.com/e_snack_on/">
+                        <img src="img/instagram.png" alt="instagram"> </a>
+
+                    <a href="https://x.com/e_snack_on">
+                        <img src="img/twitterx.png" alt="twitter"> </a>
+
+                    <a href="https://www.linkedin.com/in/e-snack-on-72086a323/">
+                        <img src="img/linkedin.png" alt="linkedin"> </a>
+                </div>
+            </ul>
+            <!-- Final Ul 1 -->
+
+            <!-- Ul 2 -->
+            <ul>
+                <h3>Link</h3>
+                <li><a class="menu-opcoes" href="#Home">Home</a></li>
+                <li><a class="menu-opcoes" href="#Parceria">Parcerias</a></li>
+                <li><a class="menu-opcoes" href="#Sobre">Sobre</a></li>
+            </ul>
+            <!-- Final Ul 2 -->
+
+            <!-- Ul 3 -->
+            <ul>
+                <h3>Fale Conosco</h3>
+                <li>
+                    <p>+55 11 99999-9999</p>
+                </li>
+                <li>
+                    <p>esnack2024@gmail.com</p>
+                </li>
+                <li>
+                    <p>R. Cristóbal Cláudio Elillo, 88, Parque Cecap, Cep: 07190-065, Guarulhos - SP</p>
+                </li>
+            </ul>
+            <!-- Final Ul 3 -->
+
+        </div>
+    </footer>
+    <!-- fim do footer -->
+
+    <script src="js/main.js"></script>
+    <script src="js/carrossel.js"></script>
+
+</body>
+
+</html>

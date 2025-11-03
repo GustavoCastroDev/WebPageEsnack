@@ -1,0 +1,715 @@
+/* importando fonte */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* seletor universal, todas as tags Html */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+/*Estilizando o popup*/
+.popup {
+    background-color: rgb(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+}
+
+/* adicionando animação no scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* estilizando o texto do botão do formulário */
+.link-btn-download {
+    text-decoration: none;
+    color: #000000;
+    transition: color 0.3s;
+}
+
+.link-btn-download:hover {
+    color: #fba700;
+}
+
+/* colocando imagem de fundo no header */
+body {
+    font-family: sans-serif;
+    background-color: rgb(218, 218, 218);
+}
+
+/* Ajustando o espaço entre o header e o conteúdo main */   
+.main-header {
+    height: 58px;
+}
+
+.background-container {
+    background-image: linear-gradient(360deg, rgb(218, 218, 218) 2%,
+    rgba(255, 255, 255, 0)), url(../img/imghomepage.png);
+    min-height: 1000px;
+}
+
+/* classe reutilizável*/
+.container-cabeca {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 5%;
+    color: rgb(250, 250, 250);
+    background-color: #000000;
+}
+
+/* padronizando o espaçamento do padding */
+section,
+footer {
+    padding: 2.7rem 0;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 5%;
+    color: rgb(250, 250, 250);
+    background-color: none;
+}
+
+/* classes do site */
+
+/* posicionando os itens do menu e a logo*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* estilizando os elementos da lista (menu) */
+.opcoesmenu {
+    display: flex;
+    align-items: center;
+}
+
+.opcoesmenu li {
+    margin: 0 5px;
+    font-size: 17px;
+}
+
+.opcoesmenu li a {
+    margin: 0 15px;
+    font-size: 17px;
+    color: rgb(250, 250, 250);
+}
+
+/*hover aplicado nas opções do menu e do rodapé*/
+.menu-opcoes:hover{
+    color: #fba700;
+}
+
+/* estilizando main */
+main .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+/* estilizando main-texto */
+.texto-principal {
+    width: 50%;
+    color: rgb(255, 255, 255);
+    
+}
+.texto-principal{
+    text-shadow: 3px 3px 7px rgba(0, 0, 0, 1);
+}
+
+.texto-principal h1 {
+    font-size: 4.5rem;
+    border: 2px black;
+}
+
+.texto-principal h2 {
+    margin-top: 20px;
+}
+
+.texto-principal div {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.main-img {
+    margin-top: 30px;
+    height: 763px;
+    width: 608px;
+    padding-bottom: 30px;
+    background: url(../img/imgmain.png) no-repeat;
+}
+
+.main-img image{
+    height: 100px;
+    width: 100px;
+}
+
+/* Icone menu */
+.menu-icone {
+    display: none;
+    position: relative;
+    z-index: 10;
+}
+
+/* Resultados */
+.resultados {
+    background-color: #000000;
+}
+
+.resultados .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.resultados .texto-resultados {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 600;
+    width: 70%;
+    margin-left: 18%;
+}
+
+.titulo-parceria {
+    margin-top: 69px;
+    margin-left: 46%;
+}
+
+.sobre-parceria {
+    width: 70%;
+    margin-top: 15px;
+    margin-left: 15%;
+    text-align: center;
+    font-weight: normal;
+    margin-bottom: -30px;
+
+}
+
+.texto-parceria{
+    padding-bottom: 50px;
+}
+
+.resultados .numero-resultados {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-top: 1px;
+}
+
+.resultados .numero-resultados p {
+    text-align: center;
+    margin: 0 30px;
+    font-size: 20px;
+}
+
+.resultados .numero-resultados span {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Início da estilização dos diferenciais */
+
+/* ajustando o espaçamento entre as divs */
+.diferenciais .container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+/* estilizando o bg dos cards */
+.diferenciais {
+    background-color: rgb(218, 218, 218);
+}
+
+.card {
+    background-color: rgb(201, 201, 201);
+}
+
+.diferenciais .card {
+    width: 30%;
+    cursor: pointer;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.5s;
+    margin-top: 15px;
+}
+
+.diferenciais .card:hover {
+    background-color: #fba700;
+    box-shadow: 0px 10px 35px 8px #5e5e5e;
+}
+
+/* estilizando os cards */
+.diferenciais .card img {
+    width: 150px;
+    margin-left: 23%;
+}
+
+/* estilizando os textos dos cards */
+.diferenciais .card .titulo {
+    margin: 13px 0;
+    font-weight: 600;
+    color: black;
+    text-align: center;
+}
+
+.card-desc {
+    color: black;
+    text-align: center;
+}
+
+/* estilizando a parte de parcerias */
+.container-app {
+    justify-content: center;
+    display: flex;
+}
+
+.app-img1 {
+    background: url(../img/appimg1.png);
+    height: 600px;
+    width: 350px;
+    border-radius: 25px;
+    border-radius: 10px;
+    margin-right: 20px;
+    border: none 10px;
+}
+
+.app-img2 {
+    background: url(../img/appimg2.png);
+    height: 600px;
+    width: 350px;
+    border-radius: 25px;
+    margin-right: 20px;
+    border: none 10px;
+}
+
+.app-download {
+    background: url(../img/appimg3.png);
+    height: 600px;
+    width: 600px;
+    border-radius: 15px;
+    border: none 10px;
+}
+
+/* estilizando os parágrafos da home */
+.home-txt {
+    text-align: center;
+
+}
+
+.app-img1,
+.app-img2,
+.app-download {
+    transition: 0.5s ease;
+    /* Adicionando uma transição curta entre as divs*/
+}
+
+/*Adiconando aumento de tamanho nas divs quando passar com o mouse*/
+.app-img1:hover,
+.app-img2:hover,
+.app-download:hover {
+    transform: scale(1.05);
+    /*Aumento de 5% do tamanho*/
+}
+
+/* Início Sobre nós */
+.Sobre-nós {
+    margin: 100px auto;
+    width: 50%;
+    margin-bottom: 0px;
+}
+
+.img-sobrenos {
+    padding-bottom: 120px;
+}
+
+.imgnos {
+    max-width: 400px;
+    float: left;
+    border-radius: 10px;
+    margin-right: 30px;
+    margin-bottom: 27px;
+    transition: transform 0.3s ease-in-out;
+    /* Suavidade da animação */
+}
+
+/* Animação de zoom ao passar o mouse */
+.animação-zoom:hover {
+    transform: scale(1.1);
+}
+
+.texto-sobrenos {
+    color: #000000;
+}
+
+.texto-sobrenos h2 {
+    font-size: 42px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    line-height: 1.2;
+    margin-top: -80px;
+}
+
+.texto-sobrenos p {
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    text-align: justify;
+    text-indent: 10px;
+    letter-spacing: 0.1px;
+}
+
+/* final do Sobre nós */
+
+/* footer */
+footer {
+    background-color: #000000;
+}
+
+footer .container {
+    display: flex;
+    color: white;
+}
+
+footer .container ul {
+    margin: 5%;
+}
+
+footer .container h3 {
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+footer .container .redes-sociais img {
+    margin-right: 10px;
+}
+
+footer .container ul>p {
+    margin: 35px 0;
+}
+
+footer .container li {
+    margin: 10px 0;
+}
+
+footer .container a {
+    color: white;
+}
+
+/* final do footer */
+
+
+/* determinando até qual nível os número vão se ajustar */
+@media(max-width:440px) {
+    .resultados .numero-resultados {
+        flex-direction: column;
+    }
+
+    main .container .texto-principal h1 {
+        font-size: 3rem;
+    }
+
+    .texto-resultados {
+        margin-left: 5%;
+    }
+}
+
+.btn-download {
+    position: relative;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    outline-offset: 4px;
+    transition: filter 250ms;
+    user-select: none;
+    touch-action: manipulation;
+    margin-left: 7%;
+    margin-top: 80%;
+}
+
+.shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background: hsl(0deg 0% 0% / 0.25);
+    will-change: transform;
+    transform: translateY(2px);
+    transition: transform 600ms cubic-bezier(.3, .7, .4, 1);
+}
+
+.edge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background: linear-gradient(#b87a00, #9c6800)
+}
+
+.front {
+    display: block;
+    position: relative;
+    padding: 12px 27px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 25px;
+    color: #fba700;
+    background: hsl(0, 0%, 100%);
+    will-change: transform;
+    transform: translateY(-4px);
+    transition: transform 600ms cubic-bezier(.3, .7, .4, 1);
+}
+
+button:hover {
+    filter: brightness(110%);
+}
+
+button:hover .front {
+    transform: translateY(-6px);
+    transition: transform 250ms cubic-bezier(.3, .7, .4, 1.5);
+}
+
+button:active .front {
+    transform: translateY(-2px);
+    transition: transform 34ms;
+}
+
+button:hover .shadow {
+    transform: translateY(4px);
+    transition: transform 250ms cubic-bezier(.3, .7, .4, 1.5);
+}
+
+button:active .shadow {
+    transform: translateY(1px);
+    transition: transform 34ms;
+}
+
+button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+@media(max-width:1350px) {
+    .container-app {
+        display: block;
+        align-items: center;
+        margin-left: 3%;
+        display: grid;
+        place-items: center;
+    }
+
+    .app-img2,
+    .app-download {
+        margin-top: 20px;
+    }
+}
+
+.texto-nos {
+    color: #000000;
+}
+
+/* carrossel sobre nos */
+/* Estilos para o carrossel */
+.carousel-container {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-item {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.carousel-item img {
+    width: 100%;
+    display: block;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.carousel-button.prev {
+    left: 10px;
+    border-radius: 15px;
+}
+
+.carousel-button.next {
+    right: 10px;
+    border-radius: 15px;
+}
+
+.carousel-button.prev:hover {
+    background-color: #fba700;
+    color: #000000;
+    transition: 0.5s;
+}
+
+.carousel-button.next:hover {
+    background-color: #fba700;
+    color: #000000;
+    transition: 0.5s;
+}
+
+/* Estilos para os checkboxes de navegação */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+}
+
+.carousel-indicators input[type="radio"] {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.carousel-indicators input[type="radio"]:checked {
+    background-color: #333;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .carousel-button {
+        padding: 8px;
+    }
+}
+
+/* Responsividade */
+@media (max-width: 410px) {
+    nav {
+        .menu-icone {
+            display: block;
+        }
+    }
+
+    .opcoesmenu {
+        position: fixed;
+        background-image: linear-gradient(#383a34, #111210);
+        top: 0;
+        width: 100%;
+        height: 100%;
+        left: 100%;
+        transition: 0.5s;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .opcoesmenu li {
+        font-size: 20px;
+        margin: 20px 0;
+    }
+
+    .opcoesmenu.ativo {
+        left: 0;
+    }
+
+    main .container {
+        flex-direction: column;
+    }
+
+    /* main e opcoesmenu li estão juntos */
+    main .container .main-img,
+    main .container .opcoesmenu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    main .container .opcoesmenu h1 {
+        font-size: 4rem;
+    }
+
+    main .container .opcoesmenu div {
+        justify-content: center;
+    }
+
+    .resultados .texto-resultados,
+    .numero-resultados {
+        width: 67%;
+        text-align: center;
+
+    }
+
+    /* Responsividade dos diferenciais */
+    .numero-resultados {
+        margin-top: 15px;
+    }
+
+    .diferenciais .container {
+        flex-direction: column;
+    }
+
+    .diferenciais .card {
+        width: 100%;
+    }
+
+    .diferenciais .card img {
+        margin-left: 38%;
+    }
+
+    /* Responsividade Rodapé */
+    footer .container {
+        flex-direction: column;
+    }
+
+    footer .container ul {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .main-img {
+        margin-left: 1%;
+    }
+
+    .texto-principal {
+        text-align: center;
+    }
+
+    .titulo-parceria {
+        margin-top: 70px;
+        margin-left: 43%;
+    }
+}
+
+.invisivel{
+    display: none;
+}
+
